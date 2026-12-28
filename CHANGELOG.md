@@ -1,3 +1,6 @@
+## v1.3.6
+- Release 正文自动写入本版更新内容
+
 # MiniDrama Releases
 
 ## v1.3.5
